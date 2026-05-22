@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Φωτογραφική γκαλερί από τον Ναό του Ποσειδώνα στο Σούνιο - Φωτογραφίες υψηλής ποιότητας από Flickr.">
+    <title>Φωτογραφίες | Ναός του Ποσειδώνα στο Σούνιο</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-custom fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-landmark"></i>
+                <span>Σούνιο</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarMain">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Αρχική</a></li>
+                    <li class="nav-item"><a class="nav-link" href="istoria.html">Ιστορία</a></li>
+                    <li class="nav-item"><a class="nav-link" href="arxitektoniki.html">Αρχιτεκτονική</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="gallery.html">Φωτογραφίες</a></li>
+                    <li class="nav-item"><a class="nav-link" href="periigisi.html">Εικονική Περιήγηση</a></li>
+                    <li class="nav-item"><a class="nav-link" href="videos.html">Βίντεο</a></li>
+                    <li class="nav-item"><a class="nav-link" href="epikoinonia.html">Επικοινωνία</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header" style="background-image: url('images/temple-columns.jpg');">
+        <div class="page-header-overlay"></div>
+        <div class="container">
+            <h1>Φωτογραφίες</h1>
+            <p>Το μνημείο μέσα από τον φακό</p>
+        </div>
+    </header>
+
+    <!-- Introduction -->
+    <section class="section-light pb-0">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10 text-center">
+                    <h2 class="section-title">Συλλογή Φωτογραφιών</h2>
+                    <p class="lead">Μια επιλογή φωτογραφιών υψηλής ποιότητας από τον Ναό του Ποσειδώνα στο Σούνιο. Οι φωτογραφίες προέρχονται από <a href="https://www.flickr.com/search/?text=temple%20of%20poseidon%20sounion" target="_blank" rel="noopener">Flickr</a> και <a href="https://commons.wikimedia.org/wiki/Category:Temple_of_Poseidon_(Sounion)" target="_blank" rel="noopener">Wikimedia Commons</a> με άδεια Creative Commons.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Filters -->
+    <section class="section-light">
+        <div class="container">
+            <div class="gallery-filters text-center mb-4">
+                <button class="filter-btn active" data-filter="all">Όλες</button>
+                <button class="filter-btn" data-filter="exterior">Εξωτερικό</button>
+                <button class="filter-btn" data-filter="details">Λεπτομέρειες</button>
+                <button class="filter-btn" data-filter="sunset">Ηλιοβασίλεμα</button>
+                <button class="filter-btn" data-filter="landscape">Τοπίο</button>
+                <button class="filter-btn" data-filter="historical">Ιστορικά</button>
+            </div>
+
+            <div class="gallery-grid">
+
+                <div class="gallery-item" data-category="exterior">
+                    <a href="images/temple-main.jpg" data-bs-toggle="modal" data-bs-target="#imageModal" data-img="images/temple-main.jpg" data-caption="Πανοραμική όψη του Ναού του Ποσειδώνα">
+                        <img src="images/temple-main.jpg" alt="Ναός του Ποσειδώνα">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i><span>Πανοραμική Όψη</span></div>
+                    </a>
+                </div>
+
+                <div class="gallery-item" data-category="details">
+                    <a href="images/temple-bw.jpg" data-bs-toggle="modal" data-bs-target="#imageModal" data-img="images/temple-bw.jpg" data-caption="Λεπτομέρεια κιόνων - Ασπρόμαυρη φωτογραφία">
+                        <img src="images/temple-bw.jpg" alt="Λεπτομέρεια Κιόνων">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i><span>Λεπτομέρεια Κιόνων</span></div>
+                    </a>
+                </div>
+
+                <div class="gallery-item" data-category="exterior">
+                    <a href="images/temple-columns.jpg" data-bs-toggle="modal" data-bs-target="#imageModal" data-img="images/temple-columns.jpg" data-caption="Οι 15 σωζόμενοι κίονες">
+                        <img src="images/temple-columns.jpg" alt="Σωζόμενοι Κίονες">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i><span>Σωζόμενοι Κίονες</span></div>
+                    </a>
+                </div>
+
+                <div class="gallery-item" data-category="exterior">
+                    <a href="images/temple-athena.jpg" data-bs-toggle="modal" data-bs-target="#imageModal" data-img="images/temple-athena.jpg" data-caption="Πανοραμική άποψη">
+                        <img src="images/temple-athena.jpg" alt="Πανοραμική άποψη">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i><span>Πανοραμική Άποψη</span></div>
+                    </a>
+                </div>
+
+                <div class="gallery-item" data-category="details">
+                    <a href="images/kouros.jpg" data-bs-toggle="modal" data-bs-target="#imageModal" data-img="images/kouros.jpg" data-caption="Κούρος του Σουνίου - 6ος αιώνας π.Χ.">
+                        <img src="images/kouros.jpg" alt="Κούρος του Σουνίου">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i><span>Κούρος Σουνίου</span></div>
+                    </a>
+                </div>
+
+                <div class="gallery-item" data-category="sunset">
+                    <a href="images/hero.jpg" data-bs-toggle="modal" data-bs-target="#imageModal" data-img="images/hero.jpg" data-caption="Το ηλιοβασίλεμα στο Σούνιο">
+                        <img src="images/hero.jpg" alt="Ηλιοβασίλεμα Σουνίου">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i><span>Ηλιοβασίλεμα</span></div>
+                    </a>
+                </div>
+
+                <div class="gallery-item" data-category="details">
+                    <a href="images/temple-bw.jpg" data-bs-toggle="modal" data-bs-target="#imageModal" data-img="images/temple-bw.jpg" data-caption="Κίονες και Κιονόκρανα">
+                        <img src="images/temple-bw.jpg" alt="Κίονες και Κιονόκρανα">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i><span>Κίονες & Κιονόκρανα</span></div>
+                    </a>
+                </div>
+
+                <div class="gallery-item" data-category="landscape">
+                    <a href="images/temple-pano.jpg" data-bs-toggle="modal" data-bs-target="#imageModal" data-img="images/temple-pano.jpg" data-caption="Ο ναός από μακρινή απόσταση">
+                        <img src="images/temple-pano.jpg" alt="Ο ναός από μακρινή απόσταση">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i><span>Πανόραμα</span></div>
+                    </a>
+                </div>
+
+                <div class="gallery-item" data-category="sunset">
+                    <a href="images/sunset.jpg" data-bs-toggle="modal" data-bs-target="#imageModal" data-img="images/sunset.jpg" data-caption="Ηλιοβασίλεμα στο Σούνιο">
+                        <img src="images/sunset.jpg" alt="Ηλιοβασίλεμα Σούνιο">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i><span>Μαγικό Ηλιοβασίλεμα</span></div>
+                    </a>
+                </div>
+
+                <div class="gallery-item" data-category="historical">
+                    <a href="images/engraving.jpg" data-bs-toggle="modal" data-bs-target="#imageModal" data-img="images/engraving.jpg" data-caption="Χαρακτικό του Ναού - 1887, Σβάιγκερ-Λέρχενφελντ">
+                        <img src="images/engraving.jpg" alt="Χαρακτικό 1887">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i><span>Ιστορικό Χαρακτικό</span></div>
+                    </a>
+                </div>
+
+                <div class="gallery-item" data-category="details">
+                    <a href="images/byron.jpg" data-bs-toggle="modal" data-bs-target="#imageModal" data-img="images/byron.jpg" data-caption="Η χαραγμένη υπογραφή του Λόρδου Βύρωνα">
+                        <img src="images/byron.jpg" alt="Υπογραφή Λόρδου Βύρωνα">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i><span>Υπογραφή Λ. Βύρωνα</span></div>
+                    </a>
+                </div>
+
+                <div class="gallery-item" data-category="historical">
+                    <a href="images/dodwell.jpg" data-bs-toggle="modal" data-bs-target="#imageModal" data-img="images/dodwell.jpg" data-caption="Σχέδιο του Edward Dodwell - 19ος αιώνας">
+                        <img src="images/dodwell.jpg" alt="Σχέδιο του Dodwell">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i><span>Σχέδιο Dodwell</span></div>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Flickr Embed -->
+    <section class="section-dark">
+        <div class="container">
+            <h2 class="section-title text-center text-light">Περισσότερες φωτογραφίες από Flickr</h2>
+            <p class="section-subtitle text-center">Δείτε εκατοντάδες ακόμη φωτογραφίες στο Flickr</p>
+
+            <div class="row mt-5 justify-content-center">
+                <div class="col-lg-10">
+                    <div class="flickr-embed">
+                        <a data-flickr-embed="true" href="https://www.flickr.com/search/?text=temple%20of%20poseidon%20sounion" title="Temple of Poseidon Sounion on Flickr" target="_blank" rel="noopener">
+                            <div class="flickr-cta">
+                                <i class="fab fa-flickr"></i>
+                                <h3>Δείτε στο Flickr</h3>
+                                <p>Πάνω από 10.000 φωτογραφίες με ετικέτα "Temple of Poseidon Sounion"</p>
+                                <span class="btn btn-classic mt-3">Επίσκεψη στο Flickr <i class="fas fa-external-link-alt ms-2"></i></span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Modal -->
+    <div class="modal fade" id="imageModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered">
+            <div class="modal-content bg-transparent border-0">
+                <div class="modal-header border-0">
+                    <button type="button" class="btn-close btn-close-white ms-auto" data-bs-dismiss="modal" aria-label="Κλείσιμο"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="" id="modalImage" class="img-fluid rounded" alt="">
+                    <p id="modalCaption" class="text-light mt-3"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5>Ναός του Ποσειδώνα</h5>
+                    <p>Ένας αφιερωματικός ιστότοπος για ένα από τα σημαντικότερα μνημεία της αρχαιότητας στο Σούνιο της Αττικής.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Πλοήγηση</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="index.html">Αρχική</a></li>
+                        <li><a href="istoria.html">Ιστορία</a></li>
+                        <li><a href="arxitektoniki.html">Αρχιτεκτονική</a></li>
+                        <li><a href="gallery.html">Φωτογραφίες</a></li>
+                        <li><a href="epikoinonia.html">Επικοινωνία</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Ακολουθήστε μας</h5>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.flickr.com/" target="_blank" rel="noopener" aria-label="Flickr"><i class="fab fa-flickr"></i></a>
+                    </div>
+                    <p class="mt-3 small">Εγγραφείτε στο newsletter για ενημερώσεις:</p>
+                    <form class="footer-form">
+                        <div class="input-group">
+                            <input type="email" class="form-control" placeholder="Email" aria-label="Email">
+                            <button class="btn btn-classic" type="submit"><i class="fas fa-paper-plane"></i></button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <hr>
+            <div class="text-center">
+                <p class="mb-0">&copy; 2026 Ναός του Ποσειδώνα στο Σούνιο. Όλα τα δικαιώματα διατηρούνται.</p>
+                <p class="small">Τμήμα Πολιτισμικής Τεχνολογίας και Επικοινωνίας, Πανεπιστήμιο Αιγαίου</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
